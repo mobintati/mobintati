@@ -37,6 +37,10 @@ A modern and responsive web design agency landing page built with React and Vite
 
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mobintati&layout=compact&theme=tokyonight)](https://github.com/mobintati)
 
+## Contribution Activity
+
+[![Mobin's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mobintati&theme=tokyo-night&hide_border=true)](https://github.com/mobintati)
+
 ## Currently
 
 - Improving my front-end development skills.

@@ -25,6 +25,12 @@ A responsive movie discovery application powered by the TMDB API, featuring movi
 **Built with:** Next.js, React, TypeScript, Tailwind CSS, Redux Toolkit  
 [Live Demo](https://movie-project-ten-psi.vercel.app)
 
+### [Agency](https://github.com/mobintati/agency)
+A modern and responsive web design agency landing page built with React and Vite.
+
+**Built with:** React, JavaScript, Vite, Tailwind CSS  
+[Live Demo](https://agency-cau7djoul-mobin25.vercel.app)
+
 ## Currently
 
 - Improving my front-end development skills.

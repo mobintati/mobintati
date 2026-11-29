@@ -31,6 +31,12 @@ A modern and responsive web design agency landing page built with React and Vite
 **Built with:** React, JavaScript, Vite, Tailwind CSS  
 [Live Demo](https://agency-cau7djoul-mobin25.vercel.app)
 
+## GitHub Stats
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mobintati&show_icons=true&theme=tokyonight)](https://github.com/mobintati)
+
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mobintati&layout=compact&theme=tokyonight)](https://github.com/mobintati)
+
 ## Currently
 
 - Improving my front-end development skills.
